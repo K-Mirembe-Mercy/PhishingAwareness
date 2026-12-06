@@ -1,10 +1,10 @@
-# CodeAlpha Phishing Awareness
+# Phishing Awareness
 
 An interactive, in-browser training module that teaches people to spot and respond to phishing. It covers spotting red flags in emails, recognising fake websites, social engineering tactics, best practices, real cases and a 10-question quiz with scoring.
 
-Built for the **CodeAlpha Cyber Security Internship**.
 
-**Live demo:** https://k-mirembe-mercy.github.io/CodeAlpha_PhishingAwareness/ (available after you enable GitHub Pages, see below)
+
+**Live demo:** https://k-mirembe-mercy.github.io/PhishingAwareness/ (available after you enable GitHub Pages, see below)
 
 ## What's inside
 
@@ -23,7 +23,7 @@ No build step and no dependencies. It is plain HTML, CSS and JavaScript.
 
 ```bash
 git clone https://github.com/K-Mirembe-Mercy/CodeAlpha_PhishingAwareness.git
-cd CodeAlpha_PhishingAwareness
+cd PhishingAwareness
 python -m http.server 8000
 ```
 
@@ -34,7 +34,7 @@ Open http://localhost:8000. (You can also open `index.html` directly in a browse
 1. Push the repo to GitHub.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. After a minute your site is live at `https://<your-username>.github.io/CodeAlpha_PhishingAwareness/`.
+4. After a minute your site is live at `https://<your-username>.github.io/PhishingAwareness/`.
 
 ## Security and privacy by design
 
